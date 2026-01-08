@@ -1,85 +1,78 @@
-# Hobby Tracker 🎨⏱️
-A full-stack mobile app to track hobbies with **Appwrite** backend for authentication and data storage. Built with React Native (Expo) and React Native Paper.
+Hobby Tracker 📱✨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Hobby Tracker is a modern mobile application designed to help users log, organize, and analyze the time they spend on personal hobbies. The app focuses on simplicity, clarity, and consistency while offering powerful tracking and filtering features.
 
-## Screenshots 📸
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/77970798-a596-4299-af06-f352a5463e1e" width="200" hspace="10" alt="Dashboard">
-  <img src="https://github.com/user-attachments/assets/cb1ae4cb-a357-4812-894c-1c216fc20140" width="200" hspace="10" alt="Add Hobby">
-  <img src="https://github.com/user-attachments/assets/5aaf7054-1541-45e6-8490-152b1e3ed58b" width="200" hspace="10" alt="Statistics">
-  <img src="https://github.com/user-attachments/assets/2d8f0d0d-ae48-4a17-bb37-c0c3ab559446" width="200" hspace="10" alt="Dark Mode">
-</p>
+Built as a real-world project, it demonstrates full-stack integration using a backend-as-a-service and a scalable frontend architecture.
 
-## Features ✨
+🚀 What This App Does
 
-### 🔐 User Authentication
-- **Secure Sign Up** with email/password
-- **Login/Logout** functionality
-- **Protected routes** for authenticated users only
+Hobby Tracker allows users to:
 
-  
-### 🎯 Hobby Management
-- **Add new hobbies** with name, category, duration, and date
-- **Edit existing hobbies** to update details
-- **Delete hobbies** with confirmation dialog
-- **Track time spent** per hobby session
-- **Categorize hobbies** with custom tags
+Record daily hobby activities
 
-  ## Tech Stack 💻
-| Frontend | Backend |
-|----------|---------|
-| React Native (Expo) | Appwrite |
-| React Navigation | Appwrite Database |
-| React Native Paper | Appwrite Auth |
-| JavaScript/JSX | Appwrite Storage |
+Track time spent on each hobby
 
+Organize hobbies by categories
 
+View recent activity and usage patterns
 
+Manage their data securely through authentication
 
-## Get started
+The goal is to make personal habit tracking effortless and structured.
 
-1. Install dependencies
+🧩 Core Capabilities
+👤 Account & Sessions
 
-   ```bash
-   npm install
-   ```
+Email-based user registration and login
 
-2. Start the app
+Persistent sessions across app restarts
 
-   ```bash
-   npx expo start
-   ```
+Secure logout and session handling
 
-In the output, you'll find options to open the app in a
+🗂️ Hobby Tracking
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Create hobby entries with duration, category, and date
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Update or remove existing entries
 
-## Get a fresh project
+Automatic sorting by date, name, or duration
 
-When you're ready, run:
+Category-based filtering and search
 
-```bash
-npm run reset-project
-```
+📊 Insights & Organization
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Recent activity overview
 
-## Learn more
+Time aggregation per hobby
 
-To learn more about developing your project with Expo, look at the following resources:
+Clean and readable UI for long-term usage
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Empty-state handling for new users
 
-## Join the community
+🛠️ Technology Overview
+Frontend
 
-Join our community of developers creating universal apps.
+React Native (Expo)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Expo Router (file-based navigation)
+
+React Native Paper (Material UI)
+
+Lucide Icons
+
+Backend
+
+Appwrite Authentication
+
+Appwrite Databases
+
+Secure API-based data access
+
+⚙️ Project Setup
+Prerequisites
+
+Node.js (v18+ recommended)
+
+Expo CLI
+
+Appwrite project (cloud or self-hosted)
